@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vaibhav Pujari | CV</title>
+
+  <!-- Bootstrap (CSS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Optional: icons for a cleaner look -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <link href="./styles.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- Video background -->
+  <div class="video-bg" aria-hidden="true">
+    <video
+      class="video-bg__video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      poster=""
+    >
+      <!-- Local background video -->
+      <source src="./bg2.mp4" type="video/mp4" />
+    </video>
+    <div class="video-bg__overlay"></div>
+  </div>
+
+  <main class="cv-wrap">
+    <div class="container py-4 py-lg-5">
+      <!-- Top bar -->
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+        <div>
+          <div class="d-flex align-items-center gap-2">
+            <span class="cv-badge"><i class="bi bi-person-badge"></i></span>
+            <h1 class="cv-title mb-0">Vaibhav Pujari</h1>
+          </div>
+          <div class="cv-subtitle mt-1">
+            B.Tech (CSE) | AI, Backend, and Full-Stack Projects
+          </div>
+        </div>
+
+        <nav class="cv-nav d-flex gap-2 flex-wrap justify-content-end">
+          <a class="cv-nav__link" href="#contact">Contact</a>
+          <a class="cv-nav__link" href="#education">Education</a>
+          <a class="cv-nav__link" href="#skills">Skills</a>
+          <a class="cv-nav__link" href="#projects">Projects</a>
+        </nav>
+      </div>
+
+      <!-- Header grid (multiple column layout) -->
+      <section class="row g-4 mb-4">
+        <div class="col-12 col-lg-5">
+          <div class="card cv-card cv-card--glass h-100">
+            <div class="card-body">
+              <h2 class="cv-section-title" id="contact">
+                <i class="bi bi-telephone"></i> Contact
+              </h2>
+
+              <div class="mt-3 contact-grid">
+                <div class="contact-item">
+                  <span class="contact-label"><i class="bi bi-geo-alt"></i> Location</span>
+                  <div class="contact-value">Pune, India</div>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-label"><i class="bi bi-envelope"></i> Email</span>
+                  <div class="d-flex flex-wrap align-items-center gap-2">
+                    <a class="contact-value contact-link" href="mailto:itsvaibhavpujari@gmail.com">
+                      itsvaibhavpujari@gmail.com
+                    </a>
+                    <button
+                      type="button"
+                      class="btn btn-sm btn-outline-light copy-email"
+                      data-email="itsvaibhavpujari@gmail.com"
+                      aria-label="Copy email"
+                    >
+                      <i class="bi bi-clipboard"></i> Copy
+                    </button>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-label"><i class="bi bi-link-45deg"></i> Links</span>
+                  <div class="contact-value d-flex gap-2 flex-wrap">
+                    <a class="cv-link-pill" href="https://github.com/Vaibhavv56" target="_blank" rel="noreferrer">
+                      <i class="bi bi-github"></i> GitHub
+                    </a>
+                    <a class="cv-link-pill" href="https://leetcode.com/u/vaibhavv__56/" target="_blank" rel="noreferrer">
+                      <i class="bi bi-braces-asterisk"></i> LeetCode
+                    </a>
+                    <a class="cv-link-pill" href="https://www.linkedin.com/in/vaibhav-pujari-604505295/" target="_blank" rel="noreferrer">
+                      <i class="bi bi-linkedin"></i> LinkedIn
+                    </a>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-label"><i class="bi bi-person"></i> Phone</span>
+                  <div class="contact-value">+91 9422622200</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-7">
+          <div class="card cv-card cv-card--glass h-100">
+            <div class="card-body">
+              <h2 class="cv-section-title" id="education">
+                <i class="bi bi-mortarboard"></i> Education
+              </h2>
+
+              <div class="mt-3 resume-list">
+                <div class="resume-item">
+                  <div class="resume-title">
+                    Bachelor of Technology in Computer Science Engineering, VIT Pune
+                  </div>
+                  <div class="resume-meta">2023 - Present</div>
+                </div>
+
+                <div class="resume-item">
+                  <div class="resume-title">
+                    Higher Secondary Education (Class 12), Fergusson College, Pune
+                  </div>
+                  <div class="resume-meta">2023</div>
+                </div>
+
+                <div class="resume-item">
+                  <div class="resume-title">
+                    Secondary Education (Class 10), DES Secondary School, Pune
+                  </div>
+                  <div class="resume-meta">2021</div>
+                </div>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="resume-summary">
+                I enjoy building reliable software systems and applying AI/ML ideas to real-world problems.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills grid -->
+      <section class="row g-4 mb-4" id="skills">
+        <div class="col-12 col-lg-6">
+          <div class="card cv-card cv-card--glass h-100">
+            <div class="card-body">
+              <h2 class="cv-section-title">
+                <i class="bi bi-tools"></i> Technical Skills
+              </h2>
+              <div class="mt-3 tag-cloud">
+                <span class="tag">C</span>
+                <span class="tag">C++</span>
+                <span class="tag">Python</span>
+                <span class="tag">Java</span>
+                <span class="tag">Flutter</span>
+                <span class="tag">React Native</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">React</span>
+                <span class="tag">Django</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">SQL</span>
+                <span class="tag">Firebase</span>
+                <span class="tag">Machine Learning</span>
+                <span class="tag">Deep Learning</span>
+                <span class="tag">Generative AI</span>
+                <span class="tag">Docker</span>
+                <span class="tag">Git</span>
+                <span class="tag">Operating Systems</span>
+                <span class="tag">DBMS</span>
+                <span class="tag">OOP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-6">
+          <div class="card cv-card cv-card--glass h-100">
+            <div class="card-body">
+              <h2 class="cv-section-title">
+                <i class="bi bi-people"></i> Soft Skills
+              </h2>
+              <div class="mt-3 tag-cloud">
+                <span class="tag tag--soft">Public Speaking</span>
+                <span class="tag tag--soft">Team Leadership</span>
+                <span class="tag tag--soft">Event Management</span>
+                <span class="tag tag--soft">Decision Making</span>
+                <span class="tag tag--soft">Adaptability</span>
+              </div>
+
+              <div class="divider"></div>
+
+              <h3 class="cv-subsection-title">Roles & Responsibilities</h3>
+              <div class="resume-list">
+                <div class="resume-item">
+                  <div class="resume-title">Chairperson at IEEE SB VIT Pune</div>
+                  <div class="resume-meta">2025 - Present</div>
+                  <div class="resume-desc">Leading the IEEE student branch, driving technical initiatives, organizing events, and promoting innovation among students.</div>
+                </div>
+
+                <div class="resume-item">
+                  <div class="resume-title">Executive-member at IEEE SB VIT Pune</div>
+                  <div class="resume-meta">2024 - 2025</div>
+                  <div class="resume-desc">Executed events, managed logistics, and worked on outreach.</div>
+                </div>
+
+                <div class="resume-item">
+                  <div class="resume-title">Technical volunteer at EPEC VIT Pune</div>
+                  <div class="resume-meta">2023 - 2024</div>
+                  <div class="resume-desc">Supported workshops and helped with technical event execution.</div>
+                </div>
+
+                <div class="resume-item">
+                  <div class="resume-title">Administration Lead at Saarthi VIT Pune</div>
+                  <div class="resume-meta">2023 - 2024</div>
+                  <div class="resume-desc">Oversaw operations and coordinated event activities.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects (multiple column layout inside) -->
+      <section class="mb-4" id="projects">
+        <div class="d-flex align-items-end justify-content-between gap-3 mb-3">
+          <h2 class="cv-section-title mb-0">
+            <i class="bi bi-diagram-3"></i> Projects
+          </h2>
+          <div class="text-white-50 small">Click to expand details</div>
+        </div>
+
+        <div class="accordion" id="projectsAccordion">
+          <div class="accordion-item cv-accordion">
+            <h3 class="accordion-header" id="heading1">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
+                Sofia Properties - Mobile Application for Real Estate Agency
+              </button>
+            </h3>
+            <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="heading1" data-bs-parent="#projectsAccordion">
+              <div class="accordion-body">
+                <div class="row g-3">
+                  <div class="col-12 col-md-7">
+                    Developed a full-stack cross-platform mobile application using Flutter and Firebase for Sofiya Properties.
+                    The app lets users browse property listings, apply preference-based filters, and contact agents directly.
+                  </div>
+                  <div class="col-12 col-md-5">
+                    <div class="kv">
+                      <div class="kv-row"><span class="kv-k">Platform</span><span class="kv-v">Android</span></div>
+                      <div class="kv-row"><span class="kv-k">Tech</span><span class="kv-v">Flutter, Firebase</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item cv-accordion">
+            <h3 class="accordion-header" id="heading2">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                Niti-Nidhi (ITB Techfest'25 Finalist Project)
+              </button>
+            </h3>
+            <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#projectsAccordion">
+              <div class="accordion-body">
+                <div class="row g-3">
+                  <div class="col-12 col-md-7">
+                    Designed an AI-driven, voice-first governance platform with an accessible mobile interface to help low-literacy users
+                    access government schemes, grievance redressal, public services, and job updates.
+                    The system uses a Django-based backend with FastAPI and WebSockets, and an LLM-powered Smart IVR with Twilio,
+                    multilingual voice support, and an AI chatbot. Dashboards support monitoring and insights.
+                  </div>
+                  <div class="col-12 col-md-5">
+                    <div class="kv">
+                      <div class="kv-row"><span class="kv-k">Tech</span><span class="kv-v">React Native, Django, FastAPI, Twilio, LLM</span></div>
+                      <div class="kv-row"><span class="kv-k">Focus</span><span class="kv-v">Accessibility + Voice AI</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item cv-accordion">
+            <h3 class="accordion-header" id="heading3">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                AI Powered API Monitoring and Anomaly Detection
+              </button>
+            </h3>
+            <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#projectsAccordion">
+              <div class="accordion-body">
+                <div class="row g-3">
+                  <div class="col-12 col-md-7">
+                    Built a real-time API monitoring and anomaly detection system using OpenTelemetry, Apache Kafka, and Apache Flink
+                    for streaming data ingestion and processing. Implemented Isolation Forest-based anomaly detection with RAG support,
+                    storing data in S3 and enabling observability with Prometheus, Grafana, Loki, and Tempo.
+                  </div>
+                  <div class="col-12 col-md-5">
+                    <div class="kv">
+                      <div class="kv-row"><span class="kv-k">Tech</span><span class="kv-v">OpenTelemetry, Kafka, Flink, S3</span></div>
+                      <div class="kv-row"><span class="kv-k">Observability</span><span class="kv-v">Prometheus, Grafana, Loki, Tempo</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ongoing projects -->
+      <section class="mb-5">
+        <div class="row g-4">
+          <div class="col-12 col-lg-7">
+            <div class="card cv-card cv-card--glass h-100">
+              <div class="card-body">
+                <h2 class="cv-section-title">
+                  <i class="bi bi-hourglass-split"></i> Ongoing Project
+                </h2>
+
+                <div class="mt-3">
+                  <div class="resume-title">Mental Health Assistant</div>
+                  <div class="resume-meta">In progress</div>
+                  <div class="mt-2 resume-desc">
+                    Developed an AI-assisted mental health companion using Node.js, enabling secure patient-therapist interaction
+                    with consent-based chat sharing. Includes sentiment and risk analysis using BERT, MongoDB for storage, and
+                    automated professional report generation using Hugging Face models with LangChain for LLM orchestration.
+                  </div>
+                </div>
+
+                <div class="mt-3 tag-cloud">
+                  <span class="tag tag--soft">Node.js</span>
+                  <span class="tag tag--soft">MongoDB</span>
+                  <span class="tag tag--soft">BERT</span>
+                  <span class="tag tag--soft">LangChain</span>
+                  <span class="tag tag--soft">Hugging Face</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-5">
+            <div class="card cv-card cv-card--glass h-100">
+              <div class="card-body">
+                <h2 class="cv-section-title">
+                  <i class="bi bi-chat-dots"></i> Quick Notes
+                </h2>
+                <div class="mt-3 text-white-50">
+                  Built with a clean layout, subtle color gradients, and a full-width video background for a modern CV feel.
+                  Replace the background video URL with your own file if needed.
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="d-grid">
+                  <a class="btn btn-light cv-btn" href="mailto:itsvaibhavpujari@gmail.com">
+                    <i class="bi bi-envelope-open"></i> Contact Me
+                  </a>
+                  <a class="btn btn-outline-light cv-btn" href="https://github.com/Vaibhavv56" target="_blank" rel="noreferrer">
+                    <i class="bi bi-github"></i> View GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="cv-footer text-white-50 small pb-2">
+        © <span id="year"></span> Vaibhav Pujari. Built with Bootstrap + jQuery.
+      </footer>
+    </div>
+  </main>
+
+  <!-- Toast for clipboard actions -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="copyToast" class="toast text-bg-dark border-0" role="status" aria-live="polite" aria-atomic="true">
+      <div class="toast-body">
+        Email copied to clipboard.
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap (JS bundle) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- jQuery (used for small interactions) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+

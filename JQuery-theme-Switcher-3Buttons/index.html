@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theme Switcher with jQuery</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #cbd5e1;
+      --accent: #2563eb;
+      --accent-text: #ffffff;
+      --focus: #93c5fd;
+      --input-bg: #ffffff;
+      --shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 24px;
+      transition: all 0.25s ease;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      padding: 22px;
+    }
+
+    h1 {
+      margin-bottom: 8px;
+      font-size: 28px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .theme-buttons {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .theme-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 10px 16px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    label {
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="date"],
+    select,
+    textarea {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--input-bg);
+      color: var(--text);
+      padding: 10px;
+      outline: none;
+      transition: all 0.2s ease;
+    }
+
+    textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--focus);
+    }
+
+    .inline-controls {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin: 12px 0 16px;
+    }
+
+    .checkbox-wrap,
+    .radio-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .action-row {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: var(--accent-text);
+      border-radius: 8px;
+      padding: 10px 16px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--accent);
+    }
+
+    .panel {
+      margin-top: 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      background: var(--input-bg);
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body class="theme-default">
+  <div class="container">
+    <h1>Apply One Style to All Controls</h1>
+    <p class="subtitle">Click any button to apply one complete style to the entire page.</p>
+
+    <div class="theme-buttons">
+      <button type="button" class="theme-btn active" data-theme="default">Default Theme</button>
+      <button type="button" class="theme-btn" data-theme="dark">Dark Theme</button>
+      <button type="button" class="theme-btn" data-theme="green">Green Theme</button>
+    </div>
+
+    <form>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input id="name" type="text" placeholder="Enter your name" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="Enter your email" />
+        </div>
+        <div class="form-group">
+          <label for="dob">Date of Birth</label>
+          <input id="dob" type="date" />
+        </div>
+        <div class="form-group">
+          <label for="course">Course</label>
+          <select id="course">
+            <option value="">Select course</option>
+            <option>BCA</option>
+            <option>BSc IT</option>
+            <option>BE Computer</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Write something..."></textarea>
+      </div>
+
+      <div class="inline-controls">
+        <label class="checkbox-wrap">
+          <input type="checkbox" /> Subscribe to updates
+        </label>
+        <label class="radio-wrap">
+          <input type="radio" name="mode" checked /> Student
+        </label>
+        <label class="radio-wrap">
+          <input type="radio" name="mode" /> Professional
+        </label>
+      </div>
+
+      <div class="action-row">
+        <button type="button" class="btn">Submit</button>
+        <button type="reset" class="btn btn-secondary">Reset</button>
+      </div>
+    </form>
+
+    <div class="panel">Current theme: <strong id="theme-name">Default Theme</strong></div>
+  </div>
+
+  <script>
+    $(document).ready(function () {
+      const themes = {
+        default: {
+          name: "Default Theme",
+          bg: "#f5f7fb",
+          surface: "#ffffff",
+          text: "#1e293b",
+          muted: "#64748b",
+          border: "#cbd5e1",
+          accent: "#2563eb",
+          accentText: "#ffffff",
+          focus: "rgba(147, 197, 253, 0.5)",
+          inputBg: "#ffffff",
+          shadow: "0 6px 24px rgba(15, 23, 42, 0.08)"
+        },
+        dark: {
+          name: "Dark Theme",
+          bg: "#0f172a",
+          surface: "#111827",
+          text: "#e5e7eb",
+          muted: "#9ca3af",
+          border: "#334155",
+          accent: "#f59e0b",
+          accentText: "#111827",
+          focus: "rgba(245, 158, 11, 0.35)",
+          inputBg: "#1f2937",
+          shadow: "0 8px 28px rgba(0, 0, 0, 0.45)"
+        },
+        green: {
+          name: "Green Theme",
+          bg: "#ecfdf5",
+          surface: "#ffffff",
+          text: "#064e3b",
+          muted: "#047857",
+          border: "#6ee7b7",
+          accent: "#10b981",
+          accentText: "#ffffff",
+          focus: "rgba(16, 185, 129, 0.35)",
+          inputBg: "#f0fdf4",
+          shadow: "0 7px 22px rgba(16, 185, 129, 0.22)"
+        }
+      };
+
+      function applyTheme(themeKey) {
+        const t = themes[themeKey];
+        if (!t) return;
+
+        $("body").css({
+          "--bg": t.bg,
+          "--surface": t.surface,
+          "--text": t.text,
+          "--muted": t.muted,
+          "--border": t.border,
+          "--accent": t.accent,
+          "--accent-text": t.accentText,
+          "--focus": t.focus,
+          "--input-bg": t.inputBg,
+          "--shadow": t.shadow
+        });
+
+        $(".theme-btn").removeClass("active");
+        $('.theme-btn[data-theme="' + themeKey + '"]').addClass("active");
+        $("#theme-name").text(t.name);
+      }
+
+      $(".theme-btn").on("click", function () {
+        const selectedTheme = $(this).data("theme");
+        applyTheme(selectedTheme);
+      });
+    });
+  </script>
+</body>
+</html>

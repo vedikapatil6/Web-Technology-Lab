@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIT Project Relevance - Tabs</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center mb-5 header-title">Project Relevance at VIT</h1>
+        
+        <div class="card main-card">
+            <div class="card-body">
+                <ul class="nav nav-pills justify-content-center mb-4" id="customTabs">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#" data-target="#sdp">SDP</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-target="#edi">EDI</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-target="#dt">DT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-target="#course">Course Projects</a>
+                    </li>
+                </ul>
+
+                <div class="tab-content-container">
+                    <div class="tab-pane active" id="sdp">
+                        <h3 class="tab-title">Software Development Project (SDP)</h3>
+                        <p>SDP allows students to build full-scale software solutions focusing on software engineering principles, lifecycle management, and scalable architectures.</p>
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <div class="project-box h-100">
+                                    <h5>General SDP Projects</h5>
+                                    <p>Projects focusing on core software development, full-stack implementation, and addressing real-world software needs.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="project-box h-100">
+                                    <h5>Niti Nidhi</h5>
+                                    <p>Inclusive Governance Platform App integrated with an AI-driven IVR system.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="project-box h-100">
+                                    <h5>Women's Safety App</h5>
+                                    <p>Mobile application designed to ensure women's safety with real-time tracking and alerts.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="edi" style="display: none;">
+                        <h3 class="tab-title">Engineering Design and Innovation (EDI)</h3>
+                        <p>EDI focuses on innovative problem solving and designing systems that integrate multiple engineering disciplines.</p>
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <div class="project-box h-100">
+                                    <h5>Mediflow</h5>
+                                    <p>A streamlined healthcare workflow solution for better patient management and tracking.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="project-box h-100">
+                                    <h5>Loan Default Prediction</h5>
+                                    <p>Machine learning models utilizing historical data to predict financial loan defaults.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="project-box h-100">
+                                    <h5>Niti Nidhi</h5>
+                                    <p>Inclusive Governance Platform App integrated with an AI-based IVR system.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="dt" style="display: none;">
+                        <h3 class="tab-title">Design Thinking (DT)</h3>
+                        <p>DT emphasizes human-centric solutions, prototyping, and iterative testing to solve complex user problems.</p>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <div class="project-box h-100">
+                                    <h5>Mediflow AI</h5>
+                                    <p>Hospital Discharge Management System powered by AI to predict discharge readiness.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="project-box h-100">
+                                    <h5>VeriComply</h5>
+                                    <p>Compliance Checker to ensure regulatory adherence using automated AI audits.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="course" style="display: none;">
+                        <h3 class="tab-title">Course Projects</h3>
+                        <p>Academic projects completed across various specialized subjects integrating theoretical concepts into practical implementation.</p>
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <div class="project-box h-100">
+                                    <h5>VIT Coursework Applications</h5>
+                                    <p>Implementation of algorithms, database management systems, and web architectures as part of the VIT curriculum.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="project-box h-100">
+                                    <h5>Agentic AI Carbon Tracker</h5>
+                                    <p>AI agents developed to intelligently measure and optimize carbon footprints.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="project-box h-100">
+                                    <h5>Shadow API Detection</h5>
+                                    <p>Cybersecurity project focused on identifying and securing unmanaged or hidden APIs.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            $('.nav-link').on('click', function(e) {
+                e.preventDefault();
+                
+                $('.nav-link').removeClass('active');
+                $(this).addClass('active');
+                
+                var target = $(this).data('target');
+                
+                $('.tab-pane').fadeOut(150, function() {
+                    $('.tab-pane').removeClass('active');
+                }).promise().done(function() {
+                    $(target).fadeIn(200).addClass('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

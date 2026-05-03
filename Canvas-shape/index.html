@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canvas Shape Drawer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Canvas Shape Drawer</h1>
+      <p>Click two points on the canvas to draw a line or rectangle.</p>
+    </header>
+
+    <section class="controls" aria-label="Drawing controls">
+      <div class="control-group">
+        <label for="shapeSelect">Shape:</label>
+        <select id="shapeSelect">
+          <option value="line">Line</option>
+          <option value="rectangle">Rectangle</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="colorInput">Color:</label>
+        <input id="colorInput" type="color" value="#1f6feb">
+      </div>
+
+      <div class="control-group">
+        <label for="lineWidthInput">Line Width:</label>
+        <input id="lineWidthInput" type="range" min="1" max="10" value="2">
+        <span id="lineWidthValue">2px</span>
+      </div>
+
+      <button id="clearBtn" type="button">Clear Canvas</button>
+    </section>
+
+    <section class="canvas-wrapper">
+      <canvas id="drawingCanvas" aria-label="Drawing area"></canvas>
+      <p id="statusText" class="status">Click first point to start.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+:root {
+  --bg-color-light: #f4f4f9;
+  --text-color-light: #222222;
+  --btn-bg-light: #dddddd;
+
+  --bg-color-dark: #121212;
+  --text-color-dark: #f4f4f9;
+  --btn-bg-dark: #333333;
+}
+
+html.light {
+  --bg-color: var(--bg-color-light);
+  --text-color: var(--text-color-light);
+  --btn-bg: var(--btn-bg-light);
+}
+
+html.dark {
+  --bg-color: var(--bg-color-dark);
+  --text-color: var(--text-color-dark);
+  --btn-bg: var(--btn-bg-dark);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}

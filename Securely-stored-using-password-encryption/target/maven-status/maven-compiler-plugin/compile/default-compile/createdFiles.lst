@@ -1,0 +1,5 @@
+com\example\securespring\model\User.class
+com\example\securespring\SecureSpringApplication.class
+com\example\securespring\repository\UserRepository.class
+com\example\securespring\controller\AuthController.class
+com\example\securespring\config\SecurityConfig.class

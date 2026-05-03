@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Online Book Store</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <header>
+        <h1>Online Book Store</h1>
+        <nav>
+            <a th:href="@{/}">Home</a>
+            <a th:href="@{/login}">Login</a>
+            <a th:href="@{/register}">Register</a>
+            <a th:href="@{/catalog}">Catalog</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>Register New User</h2>
+            
+            <div th:if="${error}" class="message error" th:text="${error}"></div>
+
+            <form th:action="@{/register}" method="post">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                
+                <button type="submit" class="btn">Register</button>
+            </form>
+            <div style="text-align: center; margin-top: 20px;">
+                <a th:href="@{/login}" style="color: #4a90e2; text-decoration: none;">Already have an account? Login</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Online Book Store. All rights reserved.
+    </footer>
+</body>
+</html>

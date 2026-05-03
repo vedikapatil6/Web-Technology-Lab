@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Operations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Array Operations</h1>
+        
+        <div class="input-section">
+            <label for="arrayInput">Enter Array (comma separated numbers):</label>
+            <input type="text" id="arrayInput" placeholder="e.g., 5, 2, 9, 1, 7">
+        </div>
+
+        <div class="operations-grid">
+            <div class="op-card">
+                <button id="btnReverse">Reverse Array</button>
+                <p class="op-desc">Reverses the array elements directly.<br>Simple linear time operation.</p>
+            </div>
+
+            <div class="op-card">
+                <button id="btnBubbleSort">Bubble Sort</button>
+                <p class="op-desc">Repeatedly swaps adjacent elements if wrong order.<br>Simple but inefficient for large arrays.</p>
+            </div>
+
+            <div class="op-card">
+                <button id="btnInsertionSort">Insertion Sort</button>
+                <p class="op-desc">Builds sorted array one element at a time.<br>Inserts each item into correct position.</p>
+            </div>
+
+            <div class="op-card">
+                <button id="btnMergeSort">Merge Sort</button>
+                <p class="op-desc">Divides array into halves, sorts recursively.<br>Merges sorted halves back together.</p>
+            </div>
+
+            <div class="op-card">
+                <button id="btnQuickSort">Quick Sort</button>
+                <p class="op-desc">Selects a pivot element and partitions array.<br>Recursively sorts smaller and larger elements.</p>
+            </div>
+        </div>
+
+        <div class="search-section">
+            <input type="number" id="searchInput" placeholder="Value to search">
+            <div class="operations-grid">
+                <div class="op-card">
+                    <button id="btnLinearSearch">Linear Search</button>
+                    <p class="op-desc">Checks every element sequentially.<br>Works on any unsorted or sorted array.</p>
+                </div>
+                
+                <div class="op-card">
+                    <button id="btnBinarySearch">Binary Search</button>
+                    <p class="op-desc">Repeatedly halves the search interval.<br>Requires the array to be sorted.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="result-section">
+            <h3>Result:</h3>
+            <p id="resultDisplay">No operations performed yet.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

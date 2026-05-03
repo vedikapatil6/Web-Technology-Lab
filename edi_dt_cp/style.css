@@ -1,0 +1,68 @@
+body {
+    background-color: #f8fafc;
+    color: #334155;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header-title {
+    color: #4f46e5;
+    font-weight: 700;
+}
+
+.main-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    background-color: #ffffff;
+}
+
+.nav-pills .nav-link {
+    color: #4f46e5;
+    font-weight: 600;
+    border-radius: 8px;
+    margin: 0 5px;
+    padding: 10px 25px;
+    transition: all 0.3s ease;
+}
+
+.nav-pills .nav-link:hover {
+    background-color: #e0e7ff;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #4f46e5;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(79, 70, 229, 0.3);
+}
+
+.tab-title {
+    color: #1e293b;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.project-box {
+    background-color: #f8fafc;
+    border-left: 4px solid #4f46e5;
+    padding: 20px;
+    border-radius: 6px;
+    transition: transform 0.2s;
+}
+
+.project-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.project-box h5 {
+    color: #4f46e5;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.project-box p {
+    margin: 0;
+    font-size: 0.95rem;
+}

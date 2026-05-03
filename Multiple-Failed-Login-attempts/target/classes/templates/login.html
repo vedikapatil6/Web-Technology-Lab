@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Login</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<main class="container">
+    <section class="card">
+        <h1>Secure Login</h1>
+        <p class="subtitle">Track failed attempts and lock suspicious logins.</p>
+
+        <form th:action="@{/login}" method="post">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" placeholder="Enter username" required>
+
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p class="message error" th:if="${errorMessage}" th:text="${errorMessage}"></p>
+        <p class="message info" th:if="${infoMessage}" th:text="${infoMessage}"></p>
+
+        <div class="credentials">
+            <p><strong>Demo credentials:</strong></p>
+            <p>vaibhav / password123</p>
+            <p>student / student@123</p>
+        </div>
+    </section>
+</main>
+</body>
+</html>

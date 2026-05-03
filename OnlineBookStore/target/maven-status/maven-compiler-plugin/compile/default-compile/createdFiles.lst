@@ -1,0 +1,6 @@
+com\example\bookstore\model\User.class
+com\example\bookstore\model\Book.class
+com\example\bookstore\repository\BookRepository.class
+com\example\bookstore\repository\UserRepository.class
+com\example\bookstore\BookstoreApplication.class
+com\example\bookstore\controller\WebController.class
